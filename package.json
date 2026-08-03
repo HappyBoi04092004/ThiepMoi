@@ -1,0 +1,14 @@
+{
+  "name": "graduation-invitation",
+  "version": "1.0.0",
+  "description": "Graduation Invitation Card",
+  "main": "index.html",
+  "scripts": {
+    "dev": "start index.html",
+    "build": "echo 'Static site - no build needed'",
+    "deploy": "vercel"
+  },
+  "keywords": ["graduation", "invitation", "card"],
+  "author": "",
+  "license": "MIT"
+}
